@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navajo Fry Bread Recipe</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cream: #f5f3ee;
+      --card: #ffffff;
+      --accent: #c97c5d;
+      --accent-light: #f3d6c9;
+      --text: #2b2b2b;
+      --muted: #6f6f6f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #f5f3ee, #efeae2);
+      color: var(--text);
+      padding: 40px 20px;
+      line-height: 1.7;
+    }
+
+    .recipe-card {
+      max-width: 620px;
+      margin: auto;
+      background: var(--card);
+      padding: 32px 34px;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .recipe-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 2px dashed var(--accent-light);
+      border-radius: 18px;
+      pointer-events: none;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      text-align: center;
+      margin: 0 0 8px;
+      font-size: 2.4rem;
+      letter-spacing: 0.5px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      margin: 28px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(to right, var(--accent), transparent);
+      border-radius: 2px;
+    }
+
+    ul, ol {
+      padding-left: 22px;
+      margin: 0;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    ul li {
+      list-style: none;
+      padding: 8px 12px;
+      background: #faf7f4;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      border-left: 4px solid var(--accent);
+    }
+
+    ol li {
+      background: #fafafa;
+      padding: 10px 14px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .tip {
+      margin-top: 26px;
+      padding: 16px 18px;
+      background: var(--accent-light);
+      border-radius: 14px;
+      font-size: 0.95rem;
+    }
+
+    .tip strong {
+      color: var(--accent);
+    }
+
+    @media (max-width: 500px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .recipe-card {
+        padding: 26px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="recipe-card">
+    <h1>Navajo Fry Bread</h1>
+    <div class="subtitle">A warm, golden classic</div>
+
+    <h2>Ingredients</h2>
+    <ul>
+      <li>4 cups flour</li>
+      <li>1/2 tbsp salt</li>
+      <li>6 tsp baking powder</li>
+      <li>1/4 cup powdered milk</li>
+      <li>Hot water (as needed)</li>
+    </ul>
+
+    <h2>Instructions</h2>
+    <ol>
+      <li>Mix all dry ingredients together.</li>
+      <li>Add hot water gradually until a soft dough forms.</li>
+      <li>Let the dough stand for 1 hour.</li>
+      <li>Take a piece of dough and stretch it into a circle.</li>
+      <li>Fry in medium-hot oil until golden brown.</li>
+    </ol>
+
+    <div class="tip">
+      <strong>Tip:</strong> Keep the oil hot but not smoking — this helps the bread puff and stay light.
+    </div>
+  </div>
+
+</body>
+</html>
